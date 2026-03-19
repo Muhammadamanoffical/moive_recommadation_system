@@ -46,7 +46,7 @@ Build a recommendation system with an interactive Streamlit GUI to suggest top 5
 
 ## 📸 Screenshots
 <img width="648" height="554" alt="image" src="https://github.com/user-attachments/assets/890dba35-97c1-47f3-8119-d2b4d8226695" />
-<img width="648" height="554" alt="image" src="https://github.com/user-attachments/assets/890dba35-97c1-47f3-8119-d2b4d8226695" />
+
 ---
 
 ## ▶️ How to Run
